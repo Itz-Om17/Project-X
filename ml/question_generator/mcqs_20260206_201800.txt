@@ -1,0 +1,184 @@
+Q1: What is the primary reason for using C++ in scientific applications?
+   A) To perform advanced tasks
+   B) For its ability to run interpreted
+   C) To deal with complex environments
+   D) To take advantage of ISO standard
+   Answer: To perform advanced tasks
+   Explanation: C++ was chosen due to its ability to handle complex and advanced tasks, making it suitable for scientific applications.
+
+Q2: What is the primary difference between C++ and Python?
+   A) C++ is an interpreted language
+   B) Python is compiled
+   C) C++ is object-oriented
+   D) Python is not compiled
+   Answer: C++ is a compiled language, while Python is an interpreted language
+   Explanation: C++ is a compiled language, meaning it needs to be converted into machine code before running, whereas Python is an interpreted language, which can execute directly.
+
+Q3: What type of loop is used when the number of iterations is well-defined?
+   A) While
+   B) For
+   C) Do-While
+   D) Repeat
+   Answer: For
+   Explanation: The For loop is suitable when the number of iterations is known beforehand, whereas the While loop is used for unknown or changing iteration counts.
+
+Q4: What is the purpose of the Continue command?
+   A) To stop a loop
+   B) To bypass a section of code
+   C) To end a function
+   D) To skip to next iteration
+   Answer: To bypass a section of code
+   Explanation: Continue allows skipping to the next iteration in a loop, whereas Break stops the entire loop.
+
+Q5: What determines the order of operations when there are multiple operators?
+   A) Operator precedence
+   B) Associativity rules
+   C) Parentheses grouping
+   D) Context-dependent
+   Answer: Operator precedence
+   Explanation: Operator precedence defines which operator is evaluated first in a group of operators with different precendences.
+
+Q6: What happens when the size of a vector changes during program execution?
+   A) The size remains fixed
+   B) Memory leaks occur
+   C) The vector is deallocated
+   D) The size can be changed
+   Answer: The size can be changed
+   Explanation: A std::vector's size can change dynamically, unlike C arrays.
+
+Q7: What happens when a pointer to a vector is deleted?
+   A) Memory leaks occur
+   B) The vector is deallocated
+   C) Nothing happens
+   D) An error is raised
+   Answer: The vector is deallocated
+   Explanation: Deleting a pointer to a vector deallocates the memory allocated for that vector.
+
+Q8: What is the primary benefit of using std::vector over C arrays?
+   A) Improved performance
+   B) Memory leaks are avoided
+   C) Dynamic memory allocation
+   D) Size is fixed
+   Answer: Dynamic memory allocation
+   Explanation: std::vectors properly handle dynamic memory, making it a safer and more flexible alternative to C arrays.
+
+Q9: Why should you avoid using new and delete?
+   A) To prevent memory leaks
+   B) For performance reasons
+   C) Because it's unnecessary
+   D) It leads to errors
+   Answer: To prevent memory leaks
+   Explanation: Using new and delete can lead to forgotten deallocations, causing memory leaks.
+
+Q10: What is the primary difference between an array and a std::vector?
+   A) Arrays are dynamically allocated
+   B) Vectors are fixed-size arrays
+   C) Vectors have automatic memory management
+   D) Arrays are immutable
+   Answer: Vectors have automatic memory management
+   Explanation: std::vectors handle dynamic memory allocation, whereas arrays do not.
+
+Q11: What is the primary benefit of using std::string over char*?
+   A) Improved performance
+   B) Easier character access
+   C) Automatic memory management
+   D) Better error handling
+   Answer: Automatic memory management
+   Explanation: std::strings handle automatic memory management, making it a safer alternative to char*.
+
+Q12: What type of operations are easily possible with std::string?
+   A) Character access only
+   B) Find and retrieve elements
+   C) Replace and swap elements
+   D) Only size access
+   Answer: Find and retrieve elements
+   Explanation: std::strings provide easy access to size, find, retrieve, replace, and swap operations.
+
+Q13: What is the primary purpose of std::vector?
+   A) To handle arrays
+   B) For string manipulation
+   C) To manage dynamic memory
+   D) For input/output
+   Answer: To manage dynamic memory
+   Explanation: std::vectors provide automatic management for dynamic memory allocation.
+
+Q14: What is the primary benefit of using std::vector over arrays?
+   A) Improved performance
+   B) Easier size manipulation
+   C) Automatic memory management
+   D) Better error handling
+   Answer: Automatic memory management
+   Explanation: std::vectors handle automatic memory allocation, making it a safer alternative to arrays.
+
+Q15: What happens when you forget to delete a dynamically allocated object?
+   A) Nothing happens
+   B) Memory leaks occur
+   C) An error is raised
+   D) The program crashes
+   Answer: Memory leaks occur
+   Explanation: Forgetting to delete dynamically allocated objects leads to memory leaks.
+
+Q16: What type of loop is used when the number of iterations is unknown?
+   A) For
+   B) While
+   C) Do-While
+   D) Repeat
+   Answer: While
+   Explanation: The While loop is suitable for unknown or changing iteration counts, whereas the For loop is used for well-defined iteration numbers.
+
+Q17: What determines the order of operations when there are multiple operators with the same precedence?
+   A) Parentheses grouping
+   B) Associativity rules
+   C) Context-dependent
+   D) Operator precedence
+   Answer: Associativity rules
+   Explanation: Associativity rules define the order in which adjacent operators with the same precedence level are evaluated.
+
+Q18: What is the primary benefit of using std::string over char*?
+   A) Improved performance
+   B) Easier character access
+   C) Automatic memory management
+   D) Better error handling
+   Answer: Automatic memory management
+   Explanation: std::strings handle automatic memory allocation, making it a safer alternative to char*.
+
+Q19: What is the primary purpose of std::vector?
+   A) To handle arrays
+   B) For string manipulation
+   C) To manage dynamic memory
+   D) For input/output
+   Answer: To manage dynamic memory
+   Explanation: std::vectors provide automatic management for dynamic memory allocation.
+
+Q20: What happens when a vector is destructed?
+   A) The vector's size remains fixed
+   B) Memory leaks occur
+   C) The vector is deallocated
+   D) Nothing happens
+   Answer: The vector is deallocated
+   Explanation: When a vector is destroyed, all its elements are deleted.
+
+Q21: What type of operations can be easily performed with std::vector?
+   A) Size manipulation only
+   B) Find and retrieve elements
+   C) Replace and swap elements
+   D) Only pointer access
+   Answer: Find and retrieve elements
+   Explanation: std::vectors provide easy access to size, find, retrieve, replace, and swap operations.
+
+Q22: What is the primary benefit of using std::vector over arrays?
+   A) Improved performance
+   B) Easier size manipulation
+   C) Automatic memory management
+   D) Better error handling
+   Answer: Automatic memory management
+   Explanation: std::vectors handle automatic memory allocation, making it a safer alternative to arrays.
+
+Q23: What happens when you delete a pointer to a vector?
+   A) Memory leaks occur
+   B) The vector is deallocated
+   C) Nothing happens
+   D) An error is raised
+   Answer: The vector is deallocated
+   Explanation: Deleting a pointer to a vector deallocates the memory allocated for that vector.
+

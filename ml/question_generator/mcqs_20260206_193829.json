@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the Indian Constitution?",
+    "options": [
+      "The supreme law of India",
+      "A historical document",
+      "A book on politics",
+      "A type of tree"
+    ],
+    "correct_answer": "The supreme law of India",
+    "explanation": ""
+  },
+  {
+    "question": "What does the Indian Constitution lay down?",
+    "options": [
+      "Rules for cricket",
+      "Fundamental political principles, procedures, powers, and duties",
+      "A list of holidays",
+      "A recipe book"
+    ],
+    "correct_answer": "Fundamental political principles, procedures, powers, and duties",
+    "explanation": ""
+  },
+  {
+    "question": "What is the purpose of the Indian Constitution?",
+    "options": [
+      "To govern India",
+      "To define fundamental political principles, procedures, powers, and duties",
+      "To make laws",
+      "To declare independence"
+    ],
+    "correct_answer": "To define fundamental political principles, procedures, powers, and duties",
+    "explanation": ""
+  },
+  {
+    "question": "What type of institutions does the Indian Constitution apply to?",
+    "options": [
+      "Schools only",
+      "Government institutions only",
+      "Companies only",
+      "Universities only"
+    ],
+    "correct_answer": "Government institutions",
+    "explanation": ""
+  },
+  {
+    "question": "What is the character of the Indian Constitution?",
+    "options": [
+      "A federal constitution",
+      "A state constitution",
+      "The supreme law of India",
+      "An international treaty"
+    ],
+    "correct_answer": "The supreme law of India",
+    "explanation": ""
+  }
+]

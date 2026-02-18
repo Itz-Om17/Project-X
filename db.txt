@@ -1,0 +1,24 @@
+Resource collection{
+  _id,
+  title,
+  description,
+  totalUnits,
+  units: [
+    {
+      unitId,
+      title,
+      contentType, // video | article | quiz
+      contentUrl
+    }
+  ]
+}
+UserProgress collection
+{
+  _id,
+  userId,
+  resourceId,
+  completedUnits: ["unit1", "unit2"],
+  lastUnitId,
+  progressPercentage,
+  updatedAt
+}

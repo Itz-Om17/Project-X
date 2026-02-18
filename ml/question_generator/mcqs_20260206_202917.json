@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the primary function of the Indian Constitution?",
+    "options": [
+      "To outline India's economic policies",
+      "To define fundamental political principles and government procedures",
+      "To provide a framework for international relations",
+      "To specify environmental regulations"
+    ],
+    "correct_answer": "To define fundamental political principles and government procedures",
+    "explanation": "The Indian Constitution sets out the framework for India's governance, outlining the powers and duties of its institutions."
+  },
+  {
+    "question": "According to the document, what is a key aspect of the Indian Constitution?",
+    "options": [
+      "Its impact on international relations",
+      "Its role in defining environmental regulations",
+      "Its framework for government institutions and procedures",
+      "Its focus on economic policies"
+    ],
+    "correct_answer": "Its framework for government institutions and procedures",
+    "explanation": "The document emphasizes that the Indian Constitution defines the fundamental political principles, procedures, powers, and duties of its government institutions."
+  },
+  {
+    "question": "What is the status of the Indian Constitution?",
+    "options": [
+      "A guiding principle for India's economic development",
+      "A binding international agreement",
+      "The supreme law of India",
+      "A framework for environmental policies"
+    ],
+    "correct_answer": "The supreme law of India",
+    "explanation": "According to the document, the Indian Constitution is the supreme law of India."
+  },
+  {
+    "question": "What does the Indian Constitution lay down?",
+    "options": [
+      "India's defense policies and strategies",
+      "Fundamental political principles and government procedures",
+      "India's foreign trade agreements",
+      "Environmental conservation goals"
+    ],
+    "correct_answer": "Fundamental political principles and government procedures",
+    "explanation": "The document states that the Indian Constitution lays down the framework defining fundamental political principles, procedures, powers, and duties of government institutions."
+  },
+  {
+    "question": "What does the Indian Constitution provide a framework for?",
+    "options": [
+      "India's foreign policy",
+      "Environmental conservation efforts",
+      "Government institutions and procedures",
+      "International economic agreements"
+    ],
+    "correct_answer": "Government institutions and procedures",
+    "explanation": "The document explains that the Indian Constitution provides a framework for government institutions and procedures."
+  }
+]

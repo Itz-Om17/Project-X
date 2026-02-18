@@ -1,0 +1,57 @@
+[
+  {
+    "question": "What is the Indian Constitution?",
+    "options": [
+      "A supreme law of India",
+      "The framework for government institutions",
+      "A historical document",
+      "A book about Indian politics"
+    ],
+    "correct_answer": "A supreme law of India",
+    "explanation": "This refers to the highest authority in India that defines the fundamental principles and procedures of governance."
+  },
+  {
+    "question": "What does the Indian Constitution lay down?",
+    "options": [
+      "Only powers of government institutions",
+      "Fundamental political principles and procedures",
+      "Duties of citizens only",
+      "Powers and duties of government institutions"
+    ],
+    "correct_answer": "Powers and duties of government institutions",
+    "explanation": "The Constitution sets out the framework for government institutions, defining their roles and responsibilities."
+  },
+  {
+    "question": "What is the purpose of the Indian Constitution?",
+    "options": [
+      "To regulate individual rights",
+      "To define the structure of government",
+      "To outline economic policies",
+      "To establish social justice"
+    ],
+    "correct_answer": "To define the structure of government",
+    "explanation": "The Constitution provides a framework for the functioning of government institutions, outlining their powers and duties."
+  },
+  {
+    "question": "What does the Indian Constitution do?",
+    "options": [
+      "Provide only historical context",
+      "Define fundamental principles and procedures",
+      "Explain government policies",
+      "Describe social issues"
+    ],
+    "correct_answer": "Define fundamental principles and procedures",
+    "explanation": "The Constitution sets out the fundamental principles and procedures for governance, providing a framework for the functioning of government institutions."
+  },
+  {
+    "question": "What is the Indian Constitution not?",
+    "options": [
+      "A set of laws",
+      "A historical document only",
+      "A guide to politics",
+      "An outdated document"
+    ],
+    "correct_answer": "An outdated document",
+    "explanation": "The Indian Constitution remains in effect and provides a framework for governance, making it an ongoing and relevant document."
+  }
+]
